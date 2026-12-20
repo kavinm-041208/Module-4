@@ -22,5 +22,8 @@ except IndexError:
 ~~~
 
 ## Output
+~~~
+You're out of list range
+~~~
 
 ## Result
