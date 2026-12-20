@@ -21,5 +21,8 @@ print("Merged Dictionary:", merge(dict1, dict2))
 ~~~
 
 ## Output
+~~~
+Merged Dictionary: {'a': 10, 'b': 20, 'c': 30, 'd': 40}
+~~~
 
 ## Result
