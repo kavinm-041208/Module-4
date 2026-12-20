@@ -23,5 +23,9 @@ obj.mech(r)
 ~~~
 
 ## Output
+~~~
+Enter the radius: 5
+Area of circle: 78.5
+~~~
 
 ## Result
