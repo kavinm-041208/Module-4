@@ -50,4 +50,5 @@ Sorted by Values: {'apple': 1, 'cherry': 2, 'banana': 3}
 ~~~
 
 ## Result
+The Python program successfully sorts the dictionary alphabetically by keys and in ascending order by values
 
