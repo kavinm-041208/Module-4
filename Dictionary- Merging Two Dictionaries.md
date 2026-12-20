@@ -26,3 +26,4 @@ Merged Dictionary: {'a': 10, 'b': 20, 'c': 30, 'd': 40}
 ~~~
 
 ## Result
+The Python program successfully merges two dictionaries into a single dictionary using the ** unpacking operator.
