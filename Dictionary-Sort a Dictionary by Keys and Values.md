@@ -43,6 +43,11 @@ print("Sorted by Values:", sort_values)
 ~~~
 
 ## Sample Output
+~~~
+Original Dictionary: {'banana': 3, 'apple': 1, 'cherry': 2}
+Sorted by Keys: {'apple': 1, 'banana': 3, 'cherry': 2}
+Sorted by Values: {'apple': 1, 'cherry': 2, 'banana': 3}
+~~~
 
 ## Result
 
