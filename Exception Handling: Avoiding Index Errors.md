@@ -27,3 +27,5 @@ You're out of list range
 ~~~
 
 ## Result
+
+The Python program successfully handles the IndexError using a try-except block and displays a custom error message
