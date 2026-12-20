@@ -24,5 +24,6 @@ print("Number of lines not starting with T:", count)
 ~~~
 
 ## Output
+Number of lines not starting with T: 3
 
 ## Result
