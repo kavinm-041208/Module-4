@@ -29,3 +29,5 @@ Area of circle: 78.5
 ~~~
 
 ## Result
+
+The Python program successfully calculates the area of a circle using the class cse and method mech
